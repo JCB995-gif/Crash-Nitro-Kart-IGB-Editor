@@ -1,4 +1,4 @@
-# CNK IGB Editor
+# CRASH NITRO KART (CNK) IGB Editor
 
 Editor and viewer for **Crash Nitro Kart PS2, Xbox retail and Xbox prototype**
 Alchemy files. Requires Python 3.10+ with Tkinter. The 3D view uses Windows
@@ -189,3 +189,9 @@ DXT layout: [Microsoft BC1/BC2/BC3 documentation](https://learn.microsoft.com/en
 
 MIT; see `LICENSE`. This repository contains no game data: the editor works on
 archives from your own copy of the game.
+
+### AI-Assisted Development
+
+Parts of this project may have been developed with the assistance of AI tools. All AI-assisted contributions are subject to human review and validation.
+
+AI-generated content may contain errors or inaccuracies. The project maintainers retain responsibility for the final implementation and maintenance.
